@@ -1,0 +1,3402 @@
+[
+    {
+        "id": 1,
+        "title": "Zenith Smart VR Headset - Midnight Black",
+        "description": "Experience the best with the Zenith Smart VR Headset. Designed for everyday use with 120hz display, touchscreen, and water resistant. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 617.47,
+        "brand": "Zenith",
+        "color": "Midnight Black",
+        "features": [
+            "120Hz Display",
+            "Touchscreen",
+            "Water Resistant"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=282",
+        "views": 391,
+        "purchases": 12
+    },
+    {
+        "id": 2,
+        "title": "Nomad Modern Dress - Charcoal",
+        "description": "Experience the best with the Nomad Modern Dress. Designed for everyday use with waterproof, breathable, and lightweight. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 106.38,
+        "brand": "Nomad",
+        "color": "Charcoal",
+        "features": [
+            "Waterproof",
+            "Breathable",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,dress?lock=692",
+        "views": 217,
+        "purchases": 10
+    },
+    {
+        "id": 3,
+        "title": "Hearth Mid-Century Dining Table - Oak",
+        "description": "Experience the best with the Hearth Mid-Century Dining Table. Designed for everyday use with solid wood, memory foam, and easy assembly. Available in a stunning Oak finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1435.66,
+        "brand": "Hearth",
+        "color": "Oak",
+        "features": [
+            "Solid Wood",
+            "Memory Foam",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,diningtable?lock=852",
+        "views": 793,
+        "purchases": 95
+    },
+    {
+        "id": 4,
+        "title": "Urbanite Vintage Dress - Navy Blue",
+        "description": "Experience the best with the Urbanite Vintage Dress. Designed for everyday use with eco-friendly, slim fit, and 100% cotton. Available in a stunning Navy Blue finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 118.76,
+        "brand": "Urbanite",
+        "color": "Navy Blue",
+        "features": [
+            "Eco-friendly",
+            "Slim Fit",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,dress?lock=715",
+        "views": 750,
+        "purchases": 50
+    },
+    {
+        "id": 5,
+        "title": "Velvet Urban Sweater - Pastel Pink",
+        "description": "Experience the best with the Velvet Urban Sweater. Designed for everyday use with eco-friendly, lightweight, and breathable. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 140.57,
+        "brand": "Velvet",
+        "color": "Pastel Pink",
+        "features": [
+            "Eco-friendly",
+            "Lightweight",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sweater?lock=475",
+        "views": 152,
+        "purchases": 72
+    },
+    {
+        "id": 6,
+        "title": "Hearth Mid-Century TV Stand - Matte Black",
+        "description": "Experience the best with the Hearth Mid-Century TV Stand. Designed for everyday use with adjustable height, tempered glass, and sturdy metal frame. Available in a stunning Matte Black finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1192.44,
+        "brand": "Hearth",
+        "color": "Matte Black",
+        "features": [
+            "Adjustable Height",
+            "Tempered Glass",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,tvstand?lock=893",
+        "views": 1000,
+        "purchases": 187
+    },
+    {
+        "id": 7,
+        "title": "TechNova Smart 4K Monitor - Ocean Blue",
+        "description": "Experience the best with the TechNova Smart 4K Monitor. Designed for everyday use with long battery life, noise cancelling, and bluetooth 5.3. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 427.44,
+        "brand": "TechNova",
+        "color": "Ocean Blue",
+        "features": [
+            "Long Battery Life",
+            "Noise Cancelling",
+            "Bluetooth 5.3"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,4kmonitor?lock=345",
+        "views": 935,
+        "purchases": 189
+    },
+    {
+        "id": 8,
+        "title": "Hearth Industrial Desk - Matte Black",
+        "description": "Experience the best with the Hearth Industrial Desk. Designed for everyday use with memory foam, tempered glass, and adjustable height. Available in a stunning Matte Black finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 645.6,
+        "brand": "Hearth",
+        "color": "Matte Black",
+        "features": [
+            "Memory Foam",
+            "Tempered Glass",
+            "Adjustable Height"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,desk?lock=540",
+        "views": 263,
+        "purchases": 178
+    },
+    {
+        "id": 9,
+        "title": "Urbanite Modern Sneakers - Pastel Pink",
+        "description": "Experience the best with the Urbanite Modern Sneakers. Designed for everyday use with lightweight, waterproof, and slim fit. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 88.95,
+        "brand": "Urbanite",
+        "color": "Pastel Pink",
+        "features": [
+            "Lightweight",
+            "Waterproof",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sneakers?lock=369",
+        "views": 331,
+        "purchases": 74
+    },
+    {
+        "id": 10,
+        "title": "Forma Minimalist Sofa - Cream",
+        "description": "Experience the best with the Forma Minimalist Sofa. Designed for everyday use with genuine leather, memory foam, and sturdy metal frame. Available in a stunning Cream finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1038.89,
+        "brand": "Forma",
+        "color": "Cream",
+        "features": [
+            "Genuine Leather",
+            "Memory Foam",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,sofa?lock=383",
+        "views": 605,
+        "purchases": 140
+    },
+    {
+        "id": 11,
+        "title": "Velvet Premium Dress - Beige",
+        "description": "Experience the best with the Velvet Premium Dress. Designed for everyday use with breathable, lightweight, and 100% cotton. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 176.18,
+        "brand": "Velvet",
+        "color": "Beige",
+        "features": [
+            "Breathable",
+            "Lightweight",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,dress?lock=325",
+        "views": 628,
+        "purchases": 114
+    },
+    {
+        "id": 12,
+        "title": "Haven Mid-Century Lounge Chair - Slate Gray",
+        "description": "Experience the best with the Haven Mid-Century Lounge Chair. Designed for everyday use with solid wood, sturdy metal frame, and easy assembly. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 810.45,
+        "brand": "Haven",
+        "color": "Slate Gray",
+        "features": [
+            "Solid Wood",
+            "Sturdy Metal Frame",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,loungechair?lock=173",
+        "views": 575,
+        "purchases": 85
+    },
+    {
+        "id": 13,
+        "title": "Woodworks Ergonomic Bookshelf - Teal",
+        "description": "Experience the best with the Woodworks Ergonomic Bookshelf. Designed for everyday use with easy assembly, adjustable height, and tempered glass. Available in a stunning Teal finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1555.26,
+        "brand": "Woodworks",
+        "color": "Teal",
+        "features": [
+            "Easy Assembly",
+            "Adjustable Height",
+            "Tempered Glass"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bookshelf?lock=707",
+        "views": 846,
+        "purchases": 122
+    },
+    {
+        "id": 14,
+        "title": "Thread & Co Urban Hoodie - Charcoal",
+        "description": "Experience the best with the Thread & Co Urban Hoodie. Designed for everyday use with lightweight, stretchable, and breathable. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 62.96,
+        "brand": "Thread & Co",
+        "color": "Charcoal",
+        "features": [
+            "Lightweight",
+            "Stretchable",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,hoodie?lock=272",
+        "views": 6,
+        "purchases": 182
+    },
+    {
+        "id": 15,
+        "title": "Zenith Hyper Tablet - Silver",
+        "description": "Experience the best with the Zenith Hyper Tablet. Designed for everyday use with noise cancelling, ray tracing, and bluetooth 5.3. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 550.64,
+        "brand": "Zenith",
+        "color": "Silver",
+        "features": [
+            "Noise Cancelling",
+            "Ray Tracing",
+            "Bluetooth 5.3"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,tablet?lock=368",
+        "views": 968,
+        "purchases": 172
+    },
+    {
+        "id": 16,
+        "title": "Synapse Quantum Wireless Earbuds - Alpine White",
+        "description": "Experience the best with the Synapse Quantum Wireless Earbuds. Designed for everyday use with touchscreen, ray tracing, and 5g ready. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1259.06,
+        "brand": "Synapse",
+        "color": "Alpine White",
+        "features": [
+            "Touchscreen",
+            "Ray Tracing",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,wirelessearbuds?lock=557",
+        "views": 602,
+        "purchases": 151
+    },
+    {
+        "id": 17,
+        "title": "Aura Nexus VR Headset - Space Gray",
+        "description": "Experience the best with the Aura Nexus VR Headset. Designed for everyday use with noise cancelling, ray tracing, and water resistant. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1288.2,
+        "brand": "Aura",
+        "color": "Space Gray",
+        "features": [
+            "Noise Cancelling",
+            "Ray Tracing",
+            "Water Resistant"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=861",
+        "views": 776,
+        "purchases": 60
+    },
+    {
+        "id": 18,
+        "title": "TechNova Nexus Mechanical Keyboard - Silver",
+        "description": "Experience the best with the TechNova Nexus Mechanical Keyboard. Designed for everyday use with 120hz display, bluetooth 5.3, and long battery life. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 791.76,
+        "brand": "TechNova",
+        "color": "Silver",
+        "features": [
+            "120Hz Display",
+            "Bluetooth 5.3",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,mechanicalkeyboard?lock=119",
+        "views": 810,
+        "purchases": 137
+    },
+    {
+        "id": 19,
+        "title": "Haven Rustic Nightstand - Cream",
+        "description": "Experience the best with the Haven Rustic Nightstand. Designed for everyday use with solid wood, genuine leather, and memory foam. Available in a stunning Cream finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1817.61,
+        "brand": "Haven",
+        "color": "Cream",
+        "features": [
+            "Solid Wood",
+            "Genuine Leather",
+            "Memory Foam"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,nightstand?lock=535",
+        "views": 226,
+        "purchases": 142
+    },
+    {
+        "id": 20,
+        "title": "Elevate Casual Sweater - Charcoal",
+        "description": "Experience the best with the Elevate Casual Sweater. Designed for everyday use with 100% cotton, waterproof, and slim fit. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 113.27,
+        "brand": "Elevate",
+        "color": "Charcoal",
+        "features": [
+            "100% Cotton",
+            "Waterproof",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sweater?lock=711",
+        "views": 620,
+        "purchases": 136
+    },
+    {
+        "id": 21,
+        "title": "Nomad Classic Hoodie - Beige",
+        "description": "Experience the best with the Nomad Classic Hoodie. Designed for everyday use with eco-friendly, waterproof, and 100% cotton. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 111.72,
+        "brand": "Nomad",
+        "color": "Beige",
+        "features": [
+            "Eco-friendly",
+            "Waterproof",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,hoodie?lock=586",
+        "views": 404,
+        "purchases": 59
+    },
+    {
+        "id": 22,
+        "title": "Synapse Quantum Laptop - Alpine White",
+        "description": "Experience the best with the Synapse Quantum Laptop. Designed for everyday use with noise cancelling, long battery life, and bluetooth 5.3. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1393.59,
+        "brand": "Synapse",
+        "color": "Alpine White",
+        "features": [
+            "Noise Cancelling",
+            "Long Battery Life",
+            "Bluetooth 5.3"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,laptop?lock=942",
+        "views": 152,
+        "purchases": 70
+    },
+    {
+        "id": 23,
+        "title": "Woodworks Lux Sofa - Slate Gray",
+        "description": "Experience the best with the Woodworks Lux Sofa. Designed for everyday use with tempered glass, adjustable height, and memory foam. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1089.72,
+        "brand": "Woodworks",
+        "color": "Slate Gray",
+        "features": [
+            "Tempered Glass",
+            "Adjustable Height",
+            "Memory Foam"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,sofa?lock=335",
+        "views": 198,
+        "purchases": 64
+    },
+    {
+        "id": 24,
+        "title": "Habitat Lux Bookshelf - Matte Black",
+        "description": "Experience the best with the Habitat Lux Bookshelf. Designed for everyday use with sturdy metal frame, memory foam, and easy assembly. Available in a stunning Matte Black finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1214.19,
+        "brand": "Habitat",
+        "color": "Matte Black",
+        "features": [
+            "Sturdy Metal Frame",
+            "Memory Foam",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bookshelf?lock=882",
+        "views": 668,
+        "purchases": 81
+    },
+    {
+        "id": 25,
+        "title": "Nomad Premium Jacket - Beige",
+        "description": "Experience the best with the Nomad Premium Jacket. Designed for everyday use with lightweight, stretchable, and eco-friendly. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 102.52,
+        "brand": "Nomad",
+        "color": "Beige",
+        "features": [
+            "Lightweight",
+            "Stretchable",
+            "Eco-friendly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jacket?lock=303",
+        "views": 91,
+        "purchases": 30
+    },
+    {
+        "id": 26,
+        "title": "Nomad Modern Blazer - Crimson Red",
+        "description": "Experience the best with the Nomad Modern Blazer. Designed for everyday use with eco-friendly, breathable, and waterproof. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 111.81,
+        "brand": "Nomad",
+        "color": "Crimson Red",
+        "features": [
+            "Eco-friendly",
+            "Breathable",
+            "Waterproof"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,blazer?lock=587",
+        "views": 132,
+        "purchases": 62
+    },
+    {
+        "id": 27,
+        "title": "Aura Smart Smartphone - Space Gray",
+        "description": "Experience the best with the Aura Smart Smartphone. Designed for everyday use with long battery life, bluetooth 5.3, and ray tracing. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 404.39,
+        "brand": "Aura",
+        "color": "Space Gray",
+        "features": [
+            "Long Battery Life",
+            "Bluetooth 5.3",
+            "Ray Tracing"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartphone?lock=778",
+        "views": 500,
+        "purchases": 134
+    },
+    {
+        "id": 28,
+        "title": "Velvet Classic Sweater - Pastel Pink",
+        "description": "Experience the best with the Velvet Classic Sweater. Designed for everyday use with stretchable, lightweight, and slim fit. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 185.41,
+        "brand": "Velvet",
+        "color": "Pastel Pink",
+        "features": [
+            "Stretchable",
+            "Lightweight",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sweater?lock=40",
+        "views": 119,
+        "purchases": 187
+    },
+    {
+        "id": 29,
+        "title": "Elevate Essential Jeans - Beige",
+        "description": "Experience the best with the Elevate Essential Jeans. Designed for everyday use with slim fit, 100% cotton, and eco-friendly. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 139.47,
+        "brand": "Elevate",
+        "color": "Beige",
+        "features": [
+            "Slim Fit",
+            "100% Cotton",
+            "Eco-friendly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jeans?lock=287",
+        "views": 577,
+        "purchases": 54
+    },
+    {
+        "id": 30,
+        "title": "Habitat Industrial Bookshelf - Walnut",
+        "description": "Experience the best with the Habitat Industrial Bookshelf. Designed for everyday use with sturdy metal frame, memory foam, and easy assembly. Available in a stunning Walnut finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 876.65,
+        "brand": "Habitat",
+        "color": "Walnut",
+        "features": [
+            "Sturdy Metal Frame",
+            "Memory Foam",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bookshelf?lock=935",
+        "views": 830,
+        "purchases": 109
+    },
+    {
+        "id": 31,
+        "title": "Synapse Ultra Tablet - Alpine White",
+        "description": "Experience the best with the Synapse Ultra Tablet. Designed for everyday use with ray tracing, 120hz display, and noise cancelling. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 951.88,
+        "brand": "Synapse",
+        "color": "Alpine White",
+        "features": [
+            "Ray Tracing",
+            "120Hz Display",
+            "Noise Cancelling"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,tablet?lock=460",
+        "views": 919,
+        "purchases": 164
+    },
+    {
+        "id": 32,
+        "title": "Velvet Classic Sweater - Crimson Red",
+        "description": "Experience the best with the Velvet Classic Sweater. Designed for everyday use with waterproof, lightweight, and slim fit. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 57.39,
+        "brand": "Velvet",
+        "color": "Crimson Red",
+        "features": [
+            "Waterproof",
+            "Lightweight",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sweater?lock=324",
+        "views": 272,
+        "purchases": 116
+    },
+    {
+        "id": 33,
+        "title": "Nomad Urban Jacket - Olive Green",
+        "description": "Experience the best with the Nomad Urban Jacket. Designed for everyday use with lightweight, eco-friendly, and stretchable. Available in a stunning Olive Green finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 183.99,
+        "brand": "Nomad",
+        "color": "Olive Green",
+        "features": [
+            "Lightweight",
+            "Eco-friendly",
+            "Stretchable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jacket?lock=589",
+        "views": 618,
+        "purchases": 125
+    },
+    {
+        "id": 34,
+        "title": "Velvet Premium Hoodie - Navy Blue",
+        "description": "Experience the best with the Velvet Premium Hoodie. Designed for everyday use with breathable, stretchable, and waterproof. Available in a stunning Navy Blue finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 79.13,
+        "brand": "Velvet",
+        "color": "Navy Blue",
+        "features": [
+            "Breathable",
+            "Stretchable",
+            "Waterproof"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,hoodie?lock=591",
+        "views": 922,
+        "purchases": 108
+    },
+    {
+        "id": 35,
+        "title": "Nomad Premium Blazer - Beige",
+        "description": "Experience the best with the Nomad Premium Blazer. Designed for everyday use with eco-friendly, breathable, and stretchable. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 132.25,
+        "brand": "Nomad",
+        "color": "Beige",
+        "features": [
+            "Eco-friendly",
+            "Breathable",
+            "Stretchable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,blazer?lock=898",
+        "views": 975,
+        "purchases": 116
+    },
+    {
+        "id": 36,
+        "title": "Aura Smart VR Headset - Space Gray",
+        "description": "Experience the best with the Aura Smart VR Headset. Designed for everyday use with touchscreen, ray tracing, and 5g ready. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 689.36,
+        "brand": "Aura",
+        "color": "Space Gray",
+        "features": [
+            "Touchscreen",
+            "Ray Tracing",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=677",
+        "views": 289,
+        "purchases": 102
+    },
+    {
+        "id": 37,
+        "title": "Synapse Ultra Smartwatch - Space Gray",
+        "description": "Experience the best with the Synapse Ultra Smartwatch. Designed for everyday use with 120hz display, 5g ready, and ray tracing. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 131.91,
+        "brand": "Synapse",
+        "color": "Space Gray",
+        "features": [
+            "120Hz Display",
+            "5G Ready",
+            "Ray Tracing"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartwatch?lock=348",
+        "views": 562,
+        "purchases": 7
+    },
+    {
+        "id": 38,
+        "title": "Nomad Modern Jacket - Crimson Red",
+        "description": "Experience the best with the Nomad Modern Jacket. Designed for everyday use with breathable, lightweight, and slim fit. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 138.43,
+        "brand": "Nomad",
+        "color": "Crimson Red",
+        "features": [
+            "Breathable",
+            "Lightweight",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jacket?lock=674",
+        "views": 323,
+        "purchases": 14
+    },
+    {
+        "id": 39,
+        "title": "Aura Ultra Mechanical Keyboard - Space Gray",
+        "description": "Experience the best with the Aura Ultra Mechanical Keyboard. Designed for everyday use with touchscreen, 5g ready, and 120hz display. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1133.21,
+        "brand": "Aura",
+        "color": "Space Gray",
+        "features": [
+            "Touchscreen",
+            "5G Ready",
+            "120Hz Display"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,mechanicalkeyboard?lock=326",
+        "views": 803,
+        "purchases": 191
+    },
+    {
+        "id": 40,
+        "title": "Haven Ergonomic Bed Frame - Slate Gray",
+        "description": "Experience the best with the Haven Ergonomic Bed Frame. Designed for everyday use with adjustable height, tempered glass, and sturdy metal frame. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 358.23,
+        "brand": "Haven",
+        "color": "Slate Gray",
+        "features": [
+            "Adjustable Height",
+            "Tempered Glass",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bedframe?lock=464",
+        "views": 413,
+        "purchases": 127
+    },
+    {
+        "id": 41,
+        "title": "Forma Mid-Century Bookshelf - Slate Gray",
+        "description": "Experience the best with the Forma Mid-Century Bookshelf. Designed for everyday use with tempered glass, sturdy metal frame, and solid wood. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 248.44,
+        "brand": "Forma",
+        "color": "Slate Gray",
+        "features": [
+            "Tempered Glass",
+            "Sturdy Metal Frame",
+            "Solid Wood"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bookshelf?lock=696",
+        "views": 763,
+        "purchases": 193
+    },
+    {
+        "id": 42,
+        "title": "Aura Quantum Laptop - Space Gray",
+        "description": "Experience the best with the Aura Quantum Laptop. Designed for everyday use with water resistant, long battery life, and 5g ready. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1454.82,
+        "brand": "Aura",
+        "color": "Space Gray",
+        "features": [
+            "Water Resistant",
+            "Long Battery Life",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,laptop?lock=129",
+        "views": 563,
+        "purchases": 37
+    },
+    {
+        "id": 43,
+        "title": "Haven Mid-Century Office Chair - Cream",
+        "description": "Experience the best with the Haven Mid-Century Office Chair. Designed for everyday use with adjustable height, memory foam, and tempered glass. Available in a stunning Cream finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1403.87,
+        "brand": "Haven",
+        "color": "Cream",
+        "features": [
+            "Adjustable Height",
+            "Memory Foam",
+            "Tempered Glass"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,officechair?lock=375",
+        "views": 870,
+        "purchases": 39
+    },
+    {
+        "id": 44,
+        "title": "Nomad Classic T-Shirt - Olive Green",
+        "description": "Experience the best with the Nomad Classic T-Shirt. Designed for everyday use with stretchable, breathable, and lightweight. Available in a stunning Olive Green finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 121.84,
+        "brand": "Nomad",
+        "color": "Olive Green",
+        "features": [
+            "Stretchable",
+            "Breathable",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,t-shirt?lock=840",
+        "views": 207,
+        "purchases": 36
+    },
+    {
+        "id": 45,
+        "title": "Urbanite Urban Polos - Pastel Pink",
+        "description": "Experience the best with the Urbanite Urban Polos. Designed for everyday use with waterproof, breathable, and 100% cotton. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 49.96,
+        "brand": "Urbanite",
+        "color": "Pastel Pink",
+        "features": [
+            "Waterproof",
+            "Breathable",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,polos?lock=831",
+        "views": 604,
+        "purchases": 173
+    },
+    {
+        "id": 46,
+        "title": "Pulse Aero Drone - Midnight Black",
+        "description": "Experience the best with the Pulse Aero Drone. Designed for everyday use with long battery life, bluetooth 5.3, and ray tracing. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 448.95,
+        "brand": "Pulse",
+        "color": "Midnight Black",
+        "features": [
+            "Long Battery Life",
+            "Bluetooth 5.3",
+            "Ray Tracing"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,drone?lock=630",
+        "views": 469,
+        "purchases": 103
+    },
+    {
+        "id": 47,
+        "title": "Urbanite Urban Blazer - Olive Green",
+        "description": "Experience the best with the Urbanite Urban Blazer. Designed for everyday use with lightweight, waterproof, and slim fit. Available in a stunning Olive Green finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 156.33,
+        "brand": "Urbanite",
+        "color": "Olive Green",
+        "features": [
+            "Lightweight",
+            "Waterproof",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,blazer?lock=442",
+        "views": 673,
+        "purchases": 121
+    },
+    {
+        "id": 48,
+        "title": "Thread & Co Casual Polos - Beige",
+        "description": "Experience the best with the Thread & Co Casual Polos. Designed for everyday use with 100% cotton, eco-friendly, and lightweight. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 189.86,
+        "brand": "Thread & Co",
+        "color": "Beige",
+        "features": [
+            "100% Cotton",
+            "Eco-friendly",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,polos?lock=122",
+        "views": 457,
+        "purchases": 4
+    },
+    {
+        "id": 49,
+        "title": "Forma Mid-Century Coffee Table - Slate Gray",
+        "description": "Experience the best with the Forma Mid-Century Coffee Table. Designed for everyday use with easy assembly, solid wood, and tempered glass. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1207.77,
+        "brand": "Forma",
+        "color": "Slate Gray",
+        "features": [
+            "Easy Assembly",
+            "Solid Wood",
+            "Tempered Glass"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,coffeetable?lock=58",
+        "views": 684,
+        "purchases": 153
+    },
+    {
+        "id": 50,
+        "title": "Zenith Nexus 4K Monitor - Silver",
+        "description": "Experience the best with the Zenith Nexus 4K Monitor. Designed for everyday use with 5g ready, long battery life, and touchscreen. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 413.01,
+        "brand": "Zenith",
+        "color": "Silver",
+        "features": [
+            "5G Ready",
+            "Long Battery Life",
+            "Touchscreen"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,4kmonitor?lock=793",
+        "views": 776,
+        "purchases": 19
+    },
+    {
+        "id": 51,
+        "title": "Aura Aero Gaming Mouse - Midnight Black",
+        "description": "Experience the best with the Aura Aero Gaming Mouse. Designed for everyday use with 5g ready, ray tracing, and noise cancelling. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 569.9,
+        "brand": "Aura",
+        "color": "Midnight Black",
+        "features": [
+            "5G Ready",
+            "Ray Tracing",
+            "Noise Cancelling"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,gamingmouse?lock=36",
+        "views": 138,
+        "purchases": 59
+    },
+    {
+        "id": 52,
+        "title": "Elevate Classic Dress - Crimson Red",
+        "description": "Experience the best with the Elevate Classic Dress. Designed for everyday use with eco-friendly, stretchable, and 100% cotton. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 128.84,
+        "brand": "Elevate",
+        "color": "Crimson Red",
+        "features": [
+            "Eco-friendly",
+            "Stretchable",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,dress?lock=490",
+        "views": 737,
+        "purchases": 66
+    },
+    {
+        "id": 53,
+        "title": "Habitat Rustic Desk - Matte Black",
+        "description": "Experience the best with the Habitat Rustic Desk. Designed for everyday use with tempered glass, adjustable height, and sturdy metal frame. Available in a stunning Matte Black finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1502.54,
+        "brand": "Habitat",
+        "color": "Matte Black",
+        "features": [
+            "Tempered Glass",
+            "Adjustable Height",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,desk?lock=835",
+        "views": 278,
+        "purchases": 169
+    },
+    {
+        "id": 54,
+        "title": "Zenith Nexus Laptop - Ocean Blue",
+        "description": "Experience the best with the Zenith Nexus Laptop. Designed for everyday use with touchscreen, ray tracing, and 120hz display. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1226.26,
+        "brand": "Zenith",
+        "color": "Ocean Blue",
+        "features": [
+            "Touchscreen",
+            "Ray Tracing",
+            "120Hz Display"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,laptop?lock=948",
+        "views": 846,
+        "purchases": 109
+    },
+    {
+        "id": 55,
+        "title": "Thread & Co Casual Blazer - Charcoal",
+        "description": "Experience the best with the Thread & Co Casual Blazer. Designed for everyday use with eco-friendly, breathable, and 100% cotton. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 107.66,
+        "brand": "Thread & Co",
+        "color": "Charcoal",
+        "features": [
+            "Eco-friendly",
+            "Breathable",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,blazer?lock=47",
+        "views": 0,
+        "purchases": 16
+    },
+    {
+        "id": 56,
+        "title": "Velvet Urban Dress - Mustard Yellow",
+        "description": "Experience the best with the Velvet Urban Dress. Designed for everyday use with breathable, eco-friendly, and 100% cotton. Available in a stunning Mustard Yellow finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 130.69,
+        "brand": "Velvet",
+        "color": "Mustard Yellow",
+        "features": [
+            "Breathable",
+            "Eco-friendly",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,dress?lock=105",
+        "views": 74,
+        "purchases": 156
+    },
+    {
+        "id": 57,
+        "title": "Urbanite Vintage Dress - Mustard Yellow",
+        "description": "Experience the best with the Urbanite Vintage Dress. Designed for everyday use with lightweight, waterproof, and 100% cotton. Available in a stunning Mustard Yellow finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 42.86,
+        "brand": "Urbanite",
+        "color": "Mustard Yellow",
+        "features": [
+            "Lightweight",
+            "Waterproof",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,dress?lock=554",
+        "views": 137,
+        "purchases": 138
+    },
+    {
+        "id": 58,
+        "title": "Forma Minimalist Bed Frame - Mahogany",
+        "description": "Experience the best with the Forma Minimalist Bed Frame. Designed for everyday use with genuine leather, memory foam, and solid wood. Available in a stunning Mahogany finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1779.93,
+        "brand": "Forma",
+        "color": "Mahogany",
+        "features": [
+            "Genuine Leather",
+            "Memory Foam",
+            "Solid Wood"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bedframe?lock=638",
+        "views": 930,
+        "purchases": 126
+    },
+    {
+        "id": 59,
+        "title": "Hearth Industrial Nightstand - Teal",
+        "description": "Experience the best with the Hearth Industrial Nightstand. Designed for everyday use with sturdy metal frame, memory foam, and tempered glass. Available in a stunning Teal finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1112.62,
+        "brand": "Hearth",
+        "color": "Teal",
+        "features": [
+            "Sturdy Metal Frame",
+            "Memory Foam",
+            "Tempered Glass"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,nightstand?lock=877",
+        "views": 562,
+        "purchases": 112
+    },
+    {
+        "id": 60,
+        "title": "Thread & Co Vintage Sneakers - Beige",
+        "description": "Experience the best with the Thread & Co Vintage Sneakers. Designed for everyday use with waterproof, eco-friendly, and slim fit. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 38.71,
+        "brand": "Thread & Co",
+        "color": "Beige",
+        "features": [
+            "Waterproof",
+            "Eco-friendly",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sneakers?lock=349",
+        "views": 423,
+        "purchases": 151
+    },
+    {
+        "id": 61,
+        "title": "TechNova Aero Drone - Midnight Black",
+        "description": "Experience the best with the TechNova Aero Drone. Designed for everyday use with touchscreen, bluetooth 5.3, and long battery life. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1077.5,
+        "brand": "TechNova",
+        "color": "Midnight Black",
+        "features": [
+            "Touchscreen",
+            "Bluetooth 5.3",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,drone?lock=691",
+        "views": 262,
+        "purchases": 123
+    },
+    {
+        "id": 62,
+        "title": "Woodworks Mid-Century Desk - Matte Black",
+        "description": "Experience the best with the Woodworks Mid-Century Desk. Designed for everyday use with sturdy metal frame, solid wood, and easy assembly. Available in a stunning Matte Black finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 705.84,
+        "brand": "Woodworks",
+        "color": "Matte Black",
+        "features": [
+            "Sturdy Metal Frame",
+            "Solid Wood",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,desk?lock=203",
+        "views": 164,
+        "purchases": 17
+    },
+    {
+        "id": 63,
+        "title": "Habitat Rustic Bookshelf - Walnut",
+        "description": "Experience the best with the Habitat Rustic Bookshelf. Designed for everyday use with solid wood, tempered glass, and adjustable height. Available in a stunning Walnut finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 535.09,
+        "brand": "Habitat",
+        "color": "Walnut",
+        "features": [
+            "Solid Wood",
+            "Tempered Glass",
+            "Adjustable Height"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bookshelf?lock=996",
+        "views": 841,
+        "purchases": 32
+    },
+    {
+        "id": 64,
+        "title": "Urbanite Urban T-Shirt - Pastel Pink",
+        "description": "Experience the best with the Urbanite Urban T-Shirt. Designed for everyday use with 100% cotton, slim fit, and breathable. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 167.42,
+        "brand": "Urbanite",
+        "color": "Pastel Pink",
+        "features": [
+            "100% Cotton",
+            "Slim Fit",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,t-shirt?lock=433",
+        "views": 650,
+        "purchases": 67
+    },
+    {
+        "id": 65,
+        "title": "Woodworks Lux Desk - Teal",
+        "description": "Experience the best with the Woodworks Lux Desk. Designed for everyday use with sturdy metal frame, solid wood, and memory foam. Available in a stunning Teal finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 694.78,
+        "brand": "Woodworks",
+        "color": "Teal",
+        "features": [
+            "Sturdy Metal Frame",
+            "Solid Wood",
+            "Memory Foam"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,desk?lock=762",
+        "views": 182,
+        "purchases": 167
+    },
+    {
+        "id": 66,
+        "title": "Hearth Minimalist Lounge Chair - Oak",
+        "description": "Experience the best with the Hearth Minimalist Lounge Chair. Designed for everyday use with genuine leather, easy assembly, and sturdy metal frame. Available in a stunning Oak finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 200.39,
+        "brand": "Hearth",
+        "color": "Oak",
+        "features": [
+            "Genuine Leather",
+            "Easy Assembly",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,loungechair?lock=877",
+        "views": 871,
+        "purchases": 145
+    },
+    {
+        "id": 67,
+        "title": "Elevate Modern Sneakers - Beige",
+        "description": "Experience the best with the Elevate Modern Sneakers. Designed for everyday use with breathable, lightweight, and eco-friendly. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 185.03,
+        "brand": "Elevate",
+        "color": "Beige",
+        "features": [
+            "Breathable",
+            "Lightweight",
+            "Eco-friendly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sneakers?lock=738",
+        "views": 61,
+        "purchases": 73
+    },
+    {
+        "id": 68,
+        "title": "Habitat Mid-Century Office Chair - Mahogany",
+        "description": "Experience the best with the Habitat Mid-Century Office Chair. Designed for everyday use with easy assembly, tempered glass, and sturdy metal frame. Available in a stunning Mahogany finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1808.67,
+        "brand": "Habitat",
+        "color": "Mahogany",
+        "features": [
+            "Easy Assembly",
+            "Tempered Glass",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,officechair?lock=795",
+        "views": 642,
+        "purchases": 141
+    },
+    {
+        "id": 69,
+        "title": "Thread & Co Classic Polos - Crimson Red",
+        "description": "Experience the best with the Thread & Co Classic Polos. Designed for everyday use with lightweight, slim fit, and stretchable. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 182.74,
+        "brand": "Thread & Co",
+        "color": "Crimson Red",
+        "features": [
+            "Lightweight",
+            "Slim Fit",
+            "Stretchable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,polos?lock=168",
+        "views": 75,
+        "purchases": 119
+    },
+    {
+        "id": 70,
+        "title": "Velvet Modern Chinos - Crimson Red",
+        "description": "Experience the best with the Velvet Modern Chinos. Designed for everyday use with 100% cotton, breathable, and lightweight. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 197.03,
+        "brand": "Velvet",
+        "color": "Crimson Red",
+        "features": [
+            "100% Cotton",
+            "Breathable",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,chinos?lock=214",
+        "views": 865,
+        "purchases": 144
+    },
+    {
+        "id": 71,
+        "title": "Thread & Co Urban Blazer - Charcoal",
+        "description": "Experience the best with the Thread & Co Urban Blazer. Designed for everyday use with waterproof, slim fit, and breathable. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 127.95,
+        "brand": "Thread & Co",
+        "color": "Charcoal",
+        "features": [
+            "Waterproof",
+            "Slim Fit",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,blazer?lock=780",
+        "views": 930,
+        "purchases": 4
+    },
+    {
+        "id": 72,
+        "title": "TechNova Ultra Laptop - Alpine White",
+        "description": "Experience the best with the TechNova Ultra Laptop. Designed for everyday use with 5g ready, ray tracing, and long battery life. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 885.07,
+        "brand": "TechNova",
+        "color": "Alpine White",
+        "features": [
+            "5G Ready",
+            "Ray Tracing",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,laptop?lock=497",
+        "views": 342,
+        "purchases": 24
+    },
+    {
+        "id": 73,
+        "title": "Nomad Urban T-Shirt - Pastel Pink",
+        "description": "Experience the best with the Nomad Urban T-Shirt. Designed for everyday use with eco-friendly, stretchable, and 100% cotton. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 37.21,
+        "brand": "Nomad",
+        "color": "Pastel Pink",
+        "features": [
+            "Eco-friendly",
+            "Stretchable",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,t-shirt?lock=5",
+        "views": 311,
+        "purchases": 191
+    },
+    {
+        "id": 74,
+        "title": "Urbanite Essential T-Shirt - Olive Green",
+        "description": "Experience the best with the Urbanite Essential T-Shirt. Designed for everyday use with slim fit, lightweight, and stretchable. Available in a stunning Olive Green finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 65.8,
+        "brand": "Urbanite",
+        "color": "Olive Green",
+        "features": [
+            "Slim Fit",
+            "Lightweight",
+            "Stretchable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,t-shirt?lock=533",
+        "views": 24,
+        "purchases": 118
+    },
+    {
+        "id": 75,
+        "title": "Urbanite Urban Chinos - Pastel Pink",
+        "description": "Experience the best with the Urbanite Urban Chinos. Designed for everyday use with breathable, eco-friendly, and stretchable. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 68.05,
+        "brand": "Urbanite",
+        "color": "Pastel Pink",
+        "features": [
+            "Breathable",
+            "Eco-friendly",
+            "Stretchable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,chinos?lock=406",
+        "views": 854,
+        "purchases": 143
+    },
+    {
+        "id": 76,
+        "title": "Habitat Contemporary Bed Frame - Matte Black",
+        "description": "Experience the best with the Habitat Contemporary Bed Frame. Designed for everyday use with adjustable height, tempered glass, and solid wood. Available in a stunning Matte Black finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1800.19,
+        "brand": "Habitat",
+        "color": "Matte Black",
+        "features": [
+            "Adjustable Height",
+            "Tempered Glass",
+            "Solid Wood"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bedframe?lock=955",
+        "views": 917,
+        "purchases": 119
+    },
+    {
+        "id": 77,
+        "title": "Woodworks Industrial Nightstand - Teal",
+        "description": "Experience the best with the Woodworks Industrial Nightstand. Designed for everyday use with memory foam, tempered glass, and easy assembly. Available in a stunning Teal finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1538.67,
+        "brand": "Woodworks",
+        "color": "Teal",
+        "features": [
+            "Memory Foam",
+            "Tempered Glass",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,nightstand?lock=596",
+        "views": 162,
+        "purchases": 144
+    },
+    {
+        "id": 78,
+        "title": "Nomad Urban Jeans - Navy Blue",
+        "description": "Experience the best with the Nomad Urban Jeans. Designed for everyday use with stretchable, waterproof, and slim fit. Available in a stunning Navy Blue finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 53.72,
+        "brand": "Nomad",
+        "color": "Navy Blue",
+        "features": [
+            "Stretchable",
+            "Waterproof",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jeans?lock=383",
+        "views": 222,
+        "purchases": 147
+    },
+    {
+        "id": 79,
+        "title": "Habitat Lux Desk - Slate Gray",
+        "description": "Experience the best with the Habitat Lux Desk. Designed for everyday use with tempered glass, memory foam, and easy assembly. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 670.27,
+        "brand": "Habitat",
+        "color": "Slate Gray",
+        "features": [
+            "Tempered Glass",
+            "Memory Foam",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,desk?lock=865",
+        "views": 215,
+        "purchases": 200
+    },
+    {
+        "id": 80,
+        "title": "Pulse Nexus Laptop - Alpine White",
+        "description": "Experience the best with the Pulse Nexus Laptop. Designed for everyday use with 120hz display, noise cancelling, and water resistant. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 239.26,
+        "brand": "Pulse",
+        "color": "Alpine White",
+        "features": [
+            "120Hz Display",
+            "Noise Cancelling",
+            "Water Resistant"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,laptop?lock=226",
+        "views": 192,
+        "purchases": 109
+    },
+    {
+        "id": 81,
+        "title": "Nomad Urban Jeans - Pastel Pink",
+        "description": "Experience the best with the Nomad Urban Jeans. Designed for everyday use with breathable, lightweight, and waterproof. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 96.53,
+        "brand": "Nomad",
+        "color": "Pastel Pink",
+        "features": [
+            "Breathable",
+            "Lightweight",
+            "Waterproof"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jeans?lock=555",
+        "views": 367,
+        "purchases": 37
+    },
+    {
+        "id": 82,
+        "title": "Haven Ergonomic Bookshelf - Mahogany",
+        "description": "Experience the best with the Haven Ergonomic Bookshelf. Designed for everyday use with genuine leather, memory foam, and easy assembly. Available in a stunning Mahogany finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1166.8,
+        "brand": "Haven",
+        "color": "Mahogany",
+        "features": [
+            "Genuine Leather",
+            "Memory Foam",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bookshelf?lock=639",
+        "views": 483,
+        "purchases": 191
+    },
+    {
+        "id": 83,
+        "title": "Synapse Hyper 4K Monitor - Space Gray",
+        "description": "Experience the best with the Synapse Hyper 4K Monitor. Designed for everyday use with long battery life, touchscreen, and 5g ready. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 704.4,
+        "brand": "Synapse",
+        "color": "Space Gray",
+        "features": [
+            "Long Battery Life",
+            "Touchscreen",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,4kmonitor?lock=55",
+        "views": 495,
+        "purchases": 74
+    },
+    {
+        "id": 84,
+        "title": "Zenith Ultra Smartphone - Midnight Black",
+        "description": "Experience the best with the Zenith Ultra Smartphone. Designed for everyday use with bluetooth 5.3, ray tracing, and 5g ready. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 935.35,
+        "brand": "Zenith",
+        "color": "Midnight Black",
+        "features": [
+            "Bluetooth 5.3",
+            "Ray Tracing",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartphone?lock=549",
+        "views": 929,
+        "purchases": 190
+    },
+    {
+        "id": 85,
+        "title": "Hearth Lux Coffee Table - Oak",
+        "description": "Experience the best with the Hearth Lux Coffee Table. Designed for everyday use with memory foam, adjustable height, and easy assembly. Available in a stunning Oak finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1176.09,
+        "brand": "Hearth",
+        "color": "Oak",
+        "features": [
+            "Memory Foam",
+            "Adjustable Height",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,coffeetable?lock=728",
+        "views": 670,
+        "purchases": 66
+    },
+    {
+        "id": 86,
+        "title": "Synapse Nexus Drone - Space Gray",
+        "description": "Experience the best with the Synapse Nexus Drone. Designed for everyday use with bluetooth 5.3, ray tracing, and 120hz display. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1465.52,
+        "brand": "Synapse",
+        "color": "Space Gray",
+        "features": [
+            "Bluetooth 5.3",
+            "Ray Tracing",
+            "120Hz Display"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,drone?lock=920",
+        "views": 730,
+        "purchases": 3
+    },
+    {
+        "id": 87,
+        "title": "Habitat Lux Dining Table - Matte Black",
+        "description": "Experience the best with the Habitat Lux Dining Table. Designed for everyday use with sturdy metal frame, solid wood, and easy assembly. Available in a stunning Matte Black finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 893.41,
+        "brand": "Habitat",
+        "color": "Matte Black",
+        "features": [
+            "Sturdy Metal Frame",
+            "Solid Wood",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,diningtable?lock=21",
+        "views": 641,
+        "purchases": 95
+    },
+    {
+        "id": 88,
+        "title": "Pulse Pro Smartphone - Silver",
+        "description": "Experience the best with the Pulse Pro Smartphone. Designed for everyday use with bluetooth 5.3, 5g ready, and water resistant. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1182.14,
+        "brand": "Pulse",
+        "color": "Silver",
+        "features": [
+            "Bluetooth 5.3",
+            "5G Ready",
+            "Water Resistant"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartphone?lock=461",
+        "views": 608,
+        "purchases": 80
+    },
+    {
+        "id": 89,
+        "title": "Synapse Pro VR Headset - Silver",
+        "description": "Experience the best with the Synapse Pro VR Headset. Designed for everyday use with bluetooth 5.3, ray tracing, and noise cancelling. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 92.05,
+        "brand": "Synapse",
+        "color": "Silver",
+        "features": [
+            "Bluetooth 5.3",
+            "Ray Tracing",
+            "Noise Cancelling"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=869",
+        "views": 491,
+        "purchases": 40
+    },
+    {
+        "id": 90,
+        "title": "Nomad Premium Polos - Mustard Yellow",
+        "description": "Experience the best with the Nomad Premium Polos. Designed for everyday use with breathable, waterproof, and 100% cotton. Available in a stunning Mustard Yellow finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 45.83,
+        "brand": "Nomad",
+        "color": "Mustard Yellow",
+        "features": [
+            "Breathable",
+            "Waterproof",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,polos?lock=532",
+        "views": 822,
+        "purchases": 85
+    },
+    {
+        "id": 91,
+        "title": "Zenith Ultra Mechanical Keyboard - Space Gray",
+        "description": "Experience the best with the Zenith Ultra Mechanical Keyboard. Designed for everyday use with 5g ready, water resistant, and long battery life. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1277.55,
+        "brand": "Zenith",
+        "color": "Space Gray",
+        "features": [
+            "5G Ready",
+            "Water Resistant",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,mechanicalkeyboard?lock=350",
+        "views": 367,
+        "purchases": 158
+    },
+    {
+        "id": 92,
+        "title": "Elevate Essential Sweater - Olive Green",
+        "description": "Experience the best with the Elevate Essential Sweater. Designed for everyday use with slim fit, breathable, and lightweight. Available in a stunning Olive Green finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 65.74,
+        "brand": "Elevate",
+        "color": "Olive Green",
+        "features": [
+            "Slim Fit",
+            "Breathable",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sweater?lock=696",
+        "views": 385,
+        "purchases": 98
+    },
+    {
+        "id": 93,
+        "title": "Urbanite Modern Jeans - Beige",
+        "description": "Experience the best with the Urbanite Modern Jeans. Designed for everyday use with breathable, 100% cotton, and waterproof. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 44.47,
+        "brand": "Urbanite",
+        "color": "Beige",
+        "features": [
+            "Breathable",
+            "100% Cotton",
+            "Waterproof"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jeans?lock=736",
+        "views": 657,
+        "purchases": 42
+    },
+    {
+        "id": 94,
+        "title": "Velvet Premium Polos - Pastel Pink",
+        "description": "Experience the best with the Velvet Premium Polos. Designed for everyday use with slim fit, waterproof, and lightweight. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 89.82,
+        "brand": "Velvet",
+        "color": "Pastel Pink",
+        "features": [
+            "Slim Fit",
+            "Waterproof",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,polos?lock=64",
+        "views": 19,
+        "purchases": 192
+    },
+    {
+        "id": 95,
+        "title": "Nomad Essential Polos - Mustard Yellow",
+        "description": "Experience the best with the Nomad Essential Polos. Designed for everyday use with 100% cotton, eco-friendly, and lightweight. Available in a stunning Mustard Yellow finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 66.23,
+        "brand": "Nomad",
+        "color": "Mustard Yellow",
+        "features": [
+            "100% Cotton",
+            "Eco-friendly",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,polos?lock=502",
+        "views": 814,
+        "purchases": 69
+    },
+    {
+        "id": 96,
+        "title": "Elevate Premium T-Shirt - Charcoal",
+        "description": "Experience the best with the Elevate Premium T-Shirt. Designed for everyday use with lightweight, slim fit, and eco-friendly. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 96.58,
+        "brand": "Elevate",
+        "color": "Charcoal",
+        "features": [
+            "Lightweight",
+            "Slim Fit",
+            "Eco-friendly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,t-shirt?lock=654",
+        "views": 926,
+        "purchases": 2
+    },
+    {
+        "id": 97,
+        "title": "Woodworks Mid-Century Office Chair - Slate Gray",
+        "description": "Experience the best with the Woodworks Mid-Century Office Chair. Designed for everyday use with adjustable height, solid wood, and genuine leather. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 319.48,
+        "brand": "Woodworks",
+        "color": "Slate Gray",
+        "features": [
+            "Adjustable Height",
+            "Solid Wood",
+            "Genuine Leather"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,officechair?lock=241",
+        "views": 989,
+        "purchases": 163
+    },
+    {
+        "id": 98,
+        "title": "Elevate Premium Sweater - Mustard Yellow",
+        "description": "Experience the best with the Elevate Premium Sweater. Designed for everyday use with waterproof, breathable, and stretchable. Available in a stunning Mustard Yellow finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 138.63,
+        "brand": "Elevate",
+        "color": "Mustard Yellow",
+        "features": [
+            "Waterproof",
+            "Breathable",
+            "Stretchable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sweater?lock=781",
+        "views": 667,
+        "purchases": 9
+    },
+    {
+        "id": 99,
+        "title": "Zenith Hyper Wireless Earbuds - Ocean Blue",
+        "description": "Experience the best with the Zenith Hyper Wireless Earbuds. Designed for everyday use with long battery life, bluetooth 5.3, and 5g ready. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1256.72,
+        "brand": "Zenith",
+        "color": "Ocean Blue",
+        "features": [
+            "Long Battery Life",
+            "Bluetooth 5.3",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,wirelessearbuds?lock=749",
+        "views": 959,
+        "purchases": 101
+    },
+    {
+        "id": 100,
+        "title": "Aura Ultra Smartwatch - Alpine White",
+        "description": "Experience the best with the Aura Ultra Smartwatch. Designed for everyday use with 5g ready, ray tracing, and long battery life. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 959.66,
+        "brand": "Aura",
+        "color": "Alpine White",
+        "features": [
+            "5G Ready",
+            "Ray Tracing",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartwatch?lock=189",
+        "views": 795,
+        "purchases": 178
+    },
+    {
+        "id": 101,
+        "title": "Synapse Pro Smartphone - Silver",
+        "description": "Experience the best with the Synapse Pro Smartphone. Designed for everyday use with 5g ready, touchscreen, and long battery life. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 356.05,
+        "brand": "Synapse",
+        "color": "Silver",
+        "features": [
+            "5G Ready",
+            "Touchscreen",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartphone?lock=718",
+        "views": 480,
+        "purchases": 38
+    },
+    {
+        "id": 102,
+        "title": "Habitat Industrial Lounge Chair - Oak",
+        "description": "Experience the best with the Habitat Industrial Lounge Chair. Designed for everyday use with memory foam, tempered glass, and sturdy metal frame. Available in a stunning Oak finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 717.63,
+        "brand": "Habitat",
+        "color": "Oak",
+        "features": [
+            "Memory Foam",
+            "Tempered Glass",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,loungechair?lock=656",
+        "views": 933,
+        "purchases": 154
+    },
+    {
+        "id": 103,
+        "title": "Aura Nexus Smartphone - Space Gray",
+        "description": "Experience the best with the Aura Nexus Smartphone. Designed for everyday use with 120hz display, noise cancelling, and bluetooth 5.3. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 69.0,
+        "brand": "Aura",
+        "color": "Space Gray",
+        "features": [
+            "120Hz Display",
+            "Noise Cancelling",
+            "Bluetooth 5.3"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartphone?lock=983",
+        "views": 61,
+        "purchases": 159
+    },
+    {
+        "id": 104,
+        "title": "Hearth Contemporary Office Chair - Slate Gray",
+        "description": "Experience the best with the Hearth Contemporary Office Chair. Designed for everyday use with memory foam, tempered glass, and solid wood. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 582.99,
+        "brand": "Hearth",
+        "color": "Slate Gray",
+        "features": [
+            "Memory Foam",
+            "Tempered Glass",
+            "Solid Wood"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,officechair?lock=495",
+        "views": 716,
+        "purchases": 127
+    },
+    {
+        "id": 105,
+        "title": "Habitat Industrial Office Chair - Slate Gray",
+        "description": "Experience the best with the Habitat Industrial Office Chair. Designed for everyday use with easy assembly, memory foam, and genuine leather. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1179.85,
+        "brand": "Habitat",
+        "color": "Slate Gray",
+        "features": [
+            "Easy Assembly",
+            "Memory Foam",
+            "Genuine Leather"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,officechair?lock=475",
+        "views": 149,
+        "purchases": 151
+    },
+    {
+        "id": 106,
+        "title": "Pulse Hyper Laptop - Alpine White",
+        "description": "Experience the best with the Pulse Hyper Laptop. Designed for everyday use with bluetooth 5.3, water resistant, and noise cancelling. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 452.51,
+        "brand": "Pulse",
+        "color": "Alpine White",
+        "features": [
+            "Bluetooth 5.3",
+            "Water Resistant",
+            "Noise Cancelling"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,laptop?lock=137",
+        "views": 723,
+        "purchases": 18
+    },
+    {
+        "id": 107,
+        "title": "Haven Minimalist Desk - Mahogany",
+        "description": "Experience the best with the Haven Minimalist Desk. Designed for everyday use with memory foam, genuine leather, and solid wood. Available in a stunning Mahogany finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1849.6,
+        "brand": "Haven",
+        "color": "Mahogany",
+        "features": [
+            "Memory Foam",
+            "Genuine Leather",
+            "Solid Wood"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,desk?lock=591",
+        "views": 553,
+        "purchases": 98
+    },
+    {
+        "id": 108,
+        "title": "Zenith Hyper VR Headset - Ocean Blue",
+        "description": "Experience the best with the Zenith Hyper VR Headset. Designed for everyday use with water resistant, bluetooth 5.3, and long battery life. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1459.89,
+        "brand": "Zenith",
+        "color": "Ocean Blue",
+        "features": [
+            "Water Resistant",
+            "Bluetooth 5.3",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=632",
+        "views": 360,
+        "purchases": 185
+    },
+    {
+        "id": 109,
+        "title": "Woodworks Minimalist Bookshelf - Slate Gray",
+        "description": "Experience the best with the Woodworks Minimalist Bookshelf. Designed for everyday use with adjustable height, solid wood, and easy assembly. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 312.78,
+        "brand": "Woodworks",
+        "color": "Slate Gray",
+        "features": [
+            "Adjustable Height",
+            "Solid Wood",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bookshelf?lock=52",
+        "views": 550,
+        "purchases": 135
+    },
+    {
+        "id": 110,
+        "title": "Hearth Mid-Century Dining Table - Mahogany",
+        "description": "Experience the best with the Hearth Mid-Century Dining Table. Designed for everyday use with memory foam, tempered glass, and adjustable height. Available in a stunning Mahogany finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1419.38,
+        "brand": "Hearth",
+        "color": "Mahogany",
+        "features": [
+            "Memory Foam",
+            "Tempered Glass",
+            "Adjustable Height"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,diningtable?lock=95",
+        "views": 489,
+        "purchases": 117
+    },
+    {
+        "id": 111,
+        "title": "Thread & Co Modern Sweater - Navy Blue",
+        "description": "Experience the best with the Thread & Co Modern Sweater. Designed for everyday use with slim fit, stretchable, and breathable. Available in a stunning Navy Blue finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 117.47,
+        "brand": "Thread & Co",
+        "color": "Navy Blue",
+        "features": [
+            "Slim Fit",
+            "Stretchable",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sweater?lock=704",
+        "views": 859,
+        "purchases": 14
+    },
+    {
+        "id": 112,
+        "title": "Woodworks Minimalist Sofa - Cream",
+        "description": "Experience the best with the Woodworks Minimalist Sofa. Designed for everyday use with sturdy metal frame, solid wood, and genuine leather. Available in a stunning Cream finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 219.05,
+        "brand": "Woodworks",
+        "color": "Cream",
+        "features": [
+            "Sturdy Metal Frame",
+            "Solid Wood",
+            "Genuine Leather"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,sofa?lock=715",
+        "views": 984,
+        "purchases": 58
+    },
+    {
+        "id": 113,
+        "title": "TechNova Aero VR Headset - Alpine White",
+        "description": "Experience the best with the TechNova Aero VR Headset. Designed for everyday use with noise cancelling, 120hz display, and 5g ready. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 253.76,
+        "brand": "TechNova",
+        "color": "Alpine White",
+        "features": [
+            "Noise Cancelling",
+            "120Hz Display",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=416",
+        "views": 558,
+        "purchases": 124
+    },
+    {
+        "id": 114,
+        "title": "Synapse Hyper VR Headset - Ocean Blue",
+        "description": "Experience the best with the Synapse Hyper VR Headset. Designed for everyday use with 120hz display, water resistant, and ray tracing. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1046.6,
+        "brand": "Synapse",
+        "color": "Ocean Blue",
+        "features": [
+            "120Hz Display",
+            "Water Resistant",
+            "Ray Tracing"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=824",
+        "views": 213,
+        "purchases": 83
+    },
+    {
+        "id": 115,
+        "title": "Urbanite Essential Polos - Charcoal",
+        "description": "Experience the best with the Urbanite Essential Polos. Designed for everyday use with stretchable, 100% cotton, and breathable. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 132.96,
+        "brand": "Urbanite",
+        "color": "Charcoal",
+        "features": [
+            "Stretchable",
+            "100% Cotton",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,polos?lock=814",
+        "views": 417,
+        "purchases": 91
+    },
+    {
+        "id": 116,
+        "title": "Woodworks Industrial Dining Table - Oak",
+        "description": "Experience the best with the Woodworks Industrial Dining Table. Designed for everyday use with adjustable height, genuine leather, and memory foam. Available in a stunning Oak finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 649.87,
+        "brand": "Woodworks",
+        "color": "Oak",
+        "features": [
+            "Adjustable Height",
+            "Genuine Leather",
+            "Memory Foam"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,diningtable?lock=558",
+        "views": 321,
+        "purchases": 125
+    },
+    {
+        "id": 117,
+        "title": "Nomad Modern T-Shirt - Navy Blue",
+        "description": "Experience the best with the Nomad Modern T-Shirt. Designed for everyday use with breathable, eco-friendly, and slim fit. Available in a stunning Navy Blue finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 104.53,
+        "brand": "Nomad",
+        "color": "Navy Blue",
+        "features": [
+            "Breathable",
+            "Eco-friendly",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,t-shirt?lock=76",
+        "views": 138,
+        "purchases": 17
+    },
+    {
+        "id": 118,
+        "title": "Habitat Minimalist Desk - Oak",
+        "description": "Experience the best with the Habitat Minimalist Desk. Designed for everyday use with solid wood, sturdy metal frame, and tempered glass. Available in a stunning Oak finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1674.67,
+        "brand": "Habitat",
+        "color": "Oak",
+        "features": [
+            "Solid Wood",
+            "Sturdy Metal Frame",
+            "Tempered Glass"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,desk?lock=857",
+        "views": 668,
+        "purchases": 13
+    },
+    {
+        "id": 119,
+        "title": "TechNova Smart VR Headset - Space Gray",
+        "description": "Experience the best with the TechNova Smart VR Headset. Designed for everyday use with 120hz display, bluetooth 5.3, and long battery life. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 247.24,
+        "brand": "TechNova",
+        "color": "Space Gray",
+        "features": [
+            "120Hz Display",
+            "Bluetooth 5.3",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=578",
+        "views": 395,
+        "purchases": 147
+    },
+    {
+        "id": 120,
+        "title": "TechNova Smart Drone - Alpine White",
+        "description": "Experience the best with the TechNova Smart Drone. Designed for everyday use with long battery life, touchscreen, and 5g ready. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 862.04,
+        "brand": "TechNova",
+        "color": "Alpine White",
+        "features": [
+            "Long Battery Life",
+            "Touchscreen",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,drone?lock=976",
+        "views": 269,
+        "purchases": 2
+    },
+    {
+        "id": 121,
+        "title": "TechNova Quantum Tablet - Alpine White",
+        "description": "Experience the best with the TechNova Quantum Tablet. Designed for everyday use with 5g ready, touchscreen, and noise cancelling. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1293.84,
+        "brand": "TechNova",
+        "color": "Alpine White",
+        "features": [
+            "5G Ready",
+            "Touchscreen",
+            "Noise Cancelling"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,tablet?lock=64",
+        "views": 11,
+        "purchases": 191
+    },
+    {
+        "id": 122,
+        "title": "Zenith Smart Laptop - Midnight Black",
+        "description": "Experience the best with the Zenith Smart Laptop. Designed for everyday use with 5g ready, bluetooth 5.3, and water resistant. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1096.18,
+        "brand": "Zenith",
+        "color": "Midnight Black",
+        "features": [
+            "5G Ready",
+            "Bluetooth 5.3",
+            "Water Resistant"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,laptop?lock=416",
+        "views": 559,
+        "purchases": 177
+    },
+    {
+        "id": 123,
+        "title": "Velvet Casual Blazer - Charcoal",
+        "description": "Experience the best with the Velvet Casual Blazer. Designed for everyday use with breathable, slim fit, and 100% cotton. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 75.16,
+        "brand": "Velvet",
+        "color": "Charcoal",
+        "features": [
+            "Breathable",
+            "Slim Fit",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,blazer?lock=696",
+        "views": 8,
+        "purchases": 121
+    },
+    {
+        "id": 124,
+        "title": "Haven Minimalist Office Chair - Mahogany",
+        "description": "Experience the best with the Haven Minimalist Office Chair. Designed for everyday use with memory foam, tempered glass, and solid wood. Available in a stunning Mahogany finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1808.79,
+        "brand": "Haven",
+        "color": "Mahogany",
+        "features": [
+            "Memory Foam",
+            "Tempered Glass",
+            "Solid Wood"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,officechair?lock=392",
+        "views": 16,
+        "purchases": 106
+    },
+    {
+        "id": 125,
+        "title": "Zenith Nexus Smartwatch - Ocean Blue",
+        "description": "Experience the best with the Zenith Nexus Smartwatch. Designed for everyday use with 5g ready, water resistant, and bluetooth 5.3. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1174.07,
+        "brand": "Zenith",
+        "color": "Ocean Blue",
+        "features": [
+            "5G Ready",
+            "Water Resistant",
+            "Bluetooth 5.3"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartwatch?lock=55",
+        "views": 139,
+        "purchases": 146
+    },
+    {
+        "id": 126,
+        "title": "Zenith Nexus 4K Monitor - Ocean Blue",
+        "description": "Experience the best with the Zenith Nexus 4K Monitor. Designed for everyday use with long battery life, 5g ready, and noise cancelling. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 296.91,
+        "brand": "Zenith",
+        "color": "Ocean Blue",
+        "features": [
+            "Long Battery Life",
+            "5G Ready",
+            "Noise Cancelling"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,4kmonitor?lock=340",
+        "views": 488,
+        "purchases": 196
+    },
+    {
+        "id": 127,
+        "title": "Elevate Premium Chinos - Crimson Red",
+        "description": "Experience the best with the Elevate Premium Chinos. Designed for everyday use with 100% cotton, stretchable, and breathable. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 81.09,
+        "brand": "Elevate",
+        "color": "Crimson Red",
+        "features": [
+            "100% Cotton",
+            "Stretchable",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,chinos?lock=37",
+        "views": 348,
+        "purchases": 50
+    },
+    {
+        "id": 128,
+        "title": "Woodworks Rustic Lounge Chair - Cream",
+        "description": "Experience the best with the Woodworks Rustic Lounge Chair. Designed for everyday use with easy assembly, genuine leather, and tempered glass. Available in a stunning Cream finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1368.33,
+        "brand": "Woodworks",
+        "color": "Cream",
+        "features": [
+            "Easy Assembly",
+            "Genuine Leather",
+            "Tempered Glass"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,loungechair?lock=918",
+        "views": 351,
+        "purchases": 59
+    },
+    {
+        "id": 129,
+        "title": "Zenith Aero Mechanical Keyboard - Silver",
+        "description": "Experience the best with the Zenith Aero Mechanical Keyboard. Designed for everyday use with long battery life, noise cancelling, and water resistant. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 542.13,
+        "brand": "Zenith",
+        "color": "Silver",
+        "features": [
+            "Long Battery Life",
+            "Noise Cancelling",
+            "Water Resistant"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,mechanicalkeyboard?lock=167",
+        "views": 998,
+        "purchases": 132
+    },
+    {
+        "id": 130,
+        "title": "TechNova Nexus Smartphone - Ocean Blue",
+        "description": "Experience the best with the TechNova Nexus Smartphone. Designed for everyday use with long battery life, bluetooth 5.3, and noise cancelling. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 140.97,
+        "brand": "TechNova",
+        "color": "Ocean Blue",
+        "features": [
+            "Long Battery Life",
+            "Bluetooth 5.3",
+            "Noise Cancelling"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartphone?lock=587",
+        "views": 777,
+        "purchases": 49
+    },
+    {
+        "id": 131,
+        "title": "Pulse Nexus VR Headset - Silver",
+        "description": "Experience the best with the Pulse Nexus VR Headset. Designed for everyday use with bluetooth 5.3, ray tracing, and 5g ready. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1340.51,
+        "brand": "Pulse",
+        "color": "Silver",
+        "features": [
+            "Bluetooth 5.3",
+            "Ray Tracing",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=915",
+        "views": 823,
+        "purchases": 154
+    },
+    {
+        "id": 132,
+        "title": "Thread & Co Essential Jacket - Navy Blue",
+        "description": "Experience the best with the Thread & Co Essential Jacket. Designed for everyday use with slim fit, waterproof, and breathable. Available in a stunning Navy Blue finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 49.98,
+        "brand": "Thread & Co",
+        "color": "Navy Blue",
+        "features": [
+            "Slim Fit",
+            "Waterproof",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jacket?lock=786",
+        "views": 25,
+        "purchases": 56
+    },
+    {
+        "id": 133,
+        "title": "TechNova Nexus Drone - Silver",
+        "description": "Experience the best with the TechNova Nexus Drone. Designed for everyday use with 5g ready, bluetooth 5.3, and noise cancelling. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 572.74,
+        "brand": "TechNova",
+        "color": "Silver",
+        "features": [
+            "5G Ready",
+            "Bluetooth 5.3",
+            "Noise Cancelling"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,drone?lock=556",
+        "views": 246,
+        "purchases": 133
+    },
+    {
+        "id": 134,
+        "title": "Haven Lux Dining Table - Cream",
+        "description": "Experience the best with the Haven Lux Dining Table. Designed for everyday use with sturdy metal frame, tempered glass, and memory foam. Available in a stunning Cream finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 903.56,
+        "brand": "Haven",
+        "color": "Cream",
+        "features": [
+            "Sturdy Metal Frame",
+            "Tempered Glass",
+            "Memory Foam"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,diningtable?lock=525",
+        "views": 706,
+        "purchases": 34
+    },
+    {
+        "id": 135,
+        "title": "Pulse Smart Tablet - Silver",
+        "description": "Experience the best with the Pulse Smart Tablet. Designed for everyday use with ray tracing, water resistant, and touchscreen. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 382.74,
+        "brand": "Pulse",
+        "color": "Silver",
+        "features": [
+            "Ray Tracing",
+            "Water Resistant",
+            "Touchscreen"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,tablet?lock=433",
+        "views": 995,
+        "purchases": 65
+    },
+    {
+        "id": 136,
+        "title": "Velvet Urban Blazer - Charcoal",
+        "description": "Experience the best with the Velvet Urban Blazer. Designed for everyday use with stretchable, 100% cotton, and lightweight. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 97.07,
+        "brand": "Velvet",
+        "color": "Charcoal",
+        "features": [
+            "Stretchable",
+            "100% Cotton",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,blazer?lock=142",
+        "views": 639,
+        "purchases": 75
+    },
+    {
+        "id": 137,
+        "title": "Hearth Rustic Sofa - Walnut",
+        "description": "Experience the best with the Hearth Rustic Sofa. Designed for everyday use with easy assembly, sturdy metal frame, and genuine leather. Available in a stunning Walnut finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 224.35,
+        "brand": "Hearth",
+        "color": "Walnut",
+        "features": [
+            "Easy Assembly",
+            "Sturdy Metal Frame",
+            "Genuine Leather"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,sofa?lock=957",
+        "views": 282,
+        "purchases": 73
+    },
+    {
+        "id": 138,
+        "title": "Forma Ergonomic Bed Frame - Matte Black",
+        "description": "Experience the best with the Forma Ergonomic Bed Frame. Designed for everyday use with memory foam, adjustable height, and solid wood. Available in a stunning Matte Black finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 201.72,
+        "brand": "Forma",
+        "color": "Matte Black",
+        "features": [
+            "Memory Foam",
+            "Adjustable Height",
+            "Solid Wood"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bedframe?lock=287",
+        "views": 361,
+        "purchases": 57
+    },
+    {
+        "id": 139,
+        "title": "Aura Quantum VR Headset - Silver",
+        "description": "Experience the best with the Aura Quantum VR Headset. Designed for everyday use with touchscreen, water resistant, and long battery life. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 113.66,
+        "brand": "Aura",
+        "color": "Silver",
+        "features": [
+            "Touchscreen",
+            "Water Resistant",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=842",
+        "views": 918,
+        "purchases": 55
+    },
+    {
+        "id": 140,
+        "title": "Habitat Contemporary Desk - Slate Gray",
+        "description": "Experience the best with the Habitat Contemporary Desk. Designed for everyday use with sturdy metal frame, adjustable height, and genuine leather. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1949.91,
+        "brand": "Habitat",
+        "color": "Slate Gray",
+        "features": [
+            "Sturdy Metal Frame",
+            "Adjustable Height",
+            "Genuine Leather"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,desk?lock=323",
+        "views": 941,
+        "purchases": 110
+    },
+    {
+        "id": 141,
+        "title": "Urbanite Urban Blazer - Charcoal",
+        "description": "Experience the best with the Urbanite Urban Blazer. Designed for everyday use with eco-friendly, waterproof, and stretchable. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 177.85,
+        "brand": "Urbanite",
+        "color": "Charcoal",
+        "features": [
+            "Eco-friendly",
+            "Waterproof",
+            "Stretchable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,blazer?lock=654",
+        "views": 810,
+        "purchases": 167
+    },
+    {
+        "id": 142,
+        "title": "Thread & Co Urban Jeans - Crimson Red",
+        "description": "Experience the best with the Thread & Co Urban Jeans. Designed for everyday use with eco-friendly, breathable, and stretchable. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 37.91,
+        "brand": "Thread & Co",
+        "color": "Crimson Red",
+        "features": [
+            "Eco-friendly",
+            "Breathable",
+            "Stretchable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jeans?lock=176",
+        "views": 696,
+        "purchases": 136
+    },
+    {
+        "id": 143,
+        "title": "Zenith Ultra Gaming Mouse - Alpine White",
+        "description": "Experience the best with the Zenith Ultra Gaming Mouse. Designed for everyday use with bluetooth 5.3, noise cancelling, and 5g ready. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 891.82,
+        "brand": "Zenith",
+        "color": "Alpine White",
+        "features": [
+            "Bluetooth 5.3",
+            "Noise Cancelling",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,gamingmouse?lock=341",
+        "views": 764,
+        "purchases": 167
+    },
+    {
+        "id": 144,
+        "title": "Hearth Contemporary Bed Frame - Cream",
+        "description": "Experience the best with the Hearth Contemporary Bed Frame. Designed for everyday use with genuine leather, solid wood, and tempered glass. Available in a stunning Cream finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 567.18,
+        "brand": "Hearth",
+        "color": "Cream",
+        "features": [
+            "Genuine Leather",
+            "Solid Wood",
+            "Tempered Glass"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bedframe?lock=872",
+        "views": 244,
+        "purchases": 66
+    },
+    {
+        "id": 145,
+        "title": "Nomad Essential T-Shirt - Crimson Red",
+        "description": "Experience the best with the Nomad Essential T-Shirt. Designed for everyday use with stretchable, slim fit, and waterproof. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 172.8,
+        "brand": "Nomad",
+        "color": "Crimson Red",
+        "features": [
+            "Stretchable",
+            "Slim Fit",
+            "Waterproof"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,t-shirt?lock=485",
+        "views": 591,
+        "purchases": 27
+    },
+    {
+        "id": 146,
+        "title": "Zenith Smart Smartwatch - Midnight Black",
+        "description": "Experience the best with the Zenith Smart Smartwatch. Designed for everyday use with noise cancelling, water resistant, and 5g ready. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 476.18,
+        "brand": "Zenith",
+        "color": "Midnight Black",
+        "features": [
+            "Noise Cancelling",
+            "Water Resistant",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartwatch?lock=102",
+        "views": 225,
+        "purchases": 129
+    },
+    {
+        "id": 147,
+        "title": "Nomad Modern Sneakers - Mustard Yellow",
+        "description": "Experience the best with the Nomad Modern Sneakers. Designed for everyday use with lightweight, 100% cotton, and slim fit. Available in a stunning Mustard Yellow finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 33.4,
+        "brand": "Nomad",
+        "color": "Mustard Yellow",
+        "features": [
+            "Lightweight",
+            "100% Cotton",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sneakers?lock=368",
+        "views": 408,
+        "purchases": 42
+    },
+    {
+        "id": 148,
+        "title": "Zenith Pro Drone - Alpine White",
+        "description": "Experience the best with the Zenith Pro Drone. Designed for everyday use with ray tracing, noise cancelling, and 5g ready. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1495.16,
+        "brand": "Zenith",
+        "color": "Alpine White",
+        "features": [
+            "Ray Tracing",
+            "Noise Cancelling",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,drone?lock=676",
+        "views": 582,
+        "purchases": 96
+    },
+    {
+        "id": 149,
+        "title": "Elevate Urban Polos - Pastel Pink",
+        "description": "Experience the best with the Elevate Urban Polos. Designed for everyday use with stretchable, 100% cotton, and waterproof. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 50.13,
+        "brand": "Elevate",
+        "color": "Pastel Pink",
+        "features": [
+            "Stretchable",
+            "100% Cotton",
+            "Waterproof"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,polos?lock=897",
+        "views": 719,
+        "purchases": 116
+    },
+    {
+        "id": 150,
+        "title": "Zenith Ultra 4K Monitor - Alpine White",
+        "description": "Experience the best with the Zenith Ultra 4K Monitor. Designed for everyday use with bluetooth 5.3, noise cancelling, and water resistant. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 669.59,
+        "brand": "Zenith",
+        "color": "Alpine White",
+        "features": [
+            "Bluetooth 5.3",
+            "Noise Cancelling",
+            "Water Resistant"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,4kmonitor?lock=533",
+        "views": 387,
+        "purchases": 47
+    },
+    {
+        "id": 151,
+        "title": "Woodworks Industrial TV Stand - Teal",
+        "description": "Experience the best with the Woodworks Industrial TV Stand. Designed for everyday use with genuine leather, tempered glass, and sturdy metal frame. Available in a stunning Teal finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1149.95,
+        "brand": "Woodworks",
+        "color": "Teal",
+        "features": [
+            "Genuine Leather",
+            "Tempered Glass",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,tvstand?lock=372",
+        "views": 614,
+        "purchases": 120
+    },
+    {
+        "id": 152,
+        "title": "Haven Contemporary Desk - Oak",
+        "description": "Experience the best with the Haven Contemporary Desk. Designed for everyday use with tempered glass, easy assembly, and genuine leather. Available in a stunning Oak finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1605.15,
+        "brand": "Haven",
+        "color": "Oak",
+        "features": [
+            "Tempered Glass",
+            "Easy Assembly",
+            "Genuine Leather"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,desk?lock=523",
+        "views": 166,
+        "purchases": 187
+    },
+    {
+        "id": 153,
+        "title": "Haven Rustic Nightstand - Slate Gray",
+        "description": "Experience the best with the Haven Rustic Nightstand. Designed for everyday use with easy assembly, sturdy metal frame, and memory foam. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 140.15,
+        "brand": "Haven",
+        "color": "Slate Gray",
+        "features": [
+            "Easy Assembly",
+            "Sturdy Metal Frame",
+            "Memory Foam"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,nightstand?lock=927",
+        "views": 401,
+        "purchases": 28
+    },
+    {
+        "id": 154,
+        "title": "Nomad Urban Chinos - Beige",
+        "description": "Experience the best with the Nomad Urban Chinos. Designed for everyday use with stretchable, 100% cotton, and slim fit. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 41.9,
+        "brand": "Nomad",
+        "color": "Beige",
+        "features": [
+            "Stretchable",
+            "100% Cotton",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,chinos?lock=813",
+        "views": 699,
+        "purchases": 66
+    },
+    {
+        "id": 155,
+        "title": "Pulse Quantum VR Headset - Ocean Blue",
+        "description": "Experience the best with the Pulse Quantum VR Headset. Designed for everyday use with 5g ready, long battery life, and touchscreen. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1257.87,
+        "brand": "Pulse",
+        "color": "Ocean Blue",
+        "features": [
+            "5G Ready",
+            "Long Battery Life",
+            "Touchscreen"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=107",
+        "views": 279,
+        "purchases": 116
+    },
+    {
+        "id": 156,
+        "title": "Thread & Co Classic Dress - Beige",
+        "description": "Experience the best with the Thread & Co Classic Dress. Designed for everyday use with waterproof, eco-friendly, and breathable. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 154.83,
+        "brand": "Thread & Co",
+        "color": "Beige",
+        "features": [
+            "Waterproof",
+            "Eco-friendly",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,dress?lock=669",
+        "views": 988,
+        "purchases": 165
+    },
+    {
+        "id": 157,
+        "title": "Urbanite Essential Blazer - Crimson Red",
+        "description": "Experience the best with the Urbanite Essential Blazer. Designed for everyday use with lightweight, waterproof, and slim fit. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 187.74,
+        "brand": "Urbanite",
+        "color": "Crimson Red",
+        "features": [
+            "Lightweight",
+            "Waterproof",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,blazer?lock=40",
+        "views": 180,
+        "purchases": 47
+    },
+    {
+        "id": 158,
+        "title": "Thread & Co Classic Polos - Navy Blue",
+        "description": "Experience the best with the Thread & Co Classic Polos. Designed for everyday use with slim fit, lightweight, and 100% cotton. Available in a stunning Navy Blue finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 19.29,
+        "brand": "Thread & Co",
+        "color": "Navy Blue",
+        "features": [
+            "Slim Fit",
+            "Lightweight",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,polos?lock=937",
+        "views": 591,
+        "purchases": 30
+    },
+    {
+        "id": 159,
+        "title": "TechNova Quantum 4K Monitor - Midnight Black",
+        "description": "Experience the best with the TechNova Quantum 4K Monitor. Designed for everyday use with noise cancelling, ray tracing, and 120hz display. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 266.11,
+        "brand": "TechNova",
+        "color": "Midnight Black",
+        "features": [
+            "Noise Cancelling",
+            "Ray Tracing",
+            "120Hz Display"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,4kmonitor?lock=57",
+        "views": 705,
+        "purchases": 100
+    },
+    {
+        "id": 160,
+        "title": "Hearth Ergonomic Coffee Table - Cream",
+        "description": "Experience the best with the Hearth Ergonomic Coffee Table. Designed for everyday use with adjustable height, easy assembly, and sturdy metal frame. Available in a stunning Cream finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1239.18,
+        "brand": "Hearth",
+        "color": "Cream",
+        "features": [
+            "Adjustable Height",
+            "Easy Assembly",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,coffeetable?lock=418",
+        "views": 807,
+        "purchases": 114
+    },
+    {
+        "id": 161,
+        "title": "Thread & Co Premium Chinos - Olive Green",
+        "description": "Experience the best with the Thread & Co Premium Chinos. Designed for everyday use with stretchable, eco-friendly, and waterproof. Available in a stunning Olive Green finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 97.13,
+        "brand": "Thread & Co",
+        "color": "Olive Green",
+        "features": [
+            "Stretchable",
+            "Eco-friendly",
+            "Waterproof"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,chinos?lock=724",
+        "views": 800,
+        "purchases": 78
+    },
+    {
+        "id": 162,
+        "title": "Elevate Premium Jeans - Navy Blue",
+        "description": "Experience the best with the Elevate Premium Jeans. Designed for everyday use with slim fit, lightweight, and 100% cotton. Available in a stunning Navy Blue finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 60.06,
+        "brand": "Elevate",
+        "color": "Navy Blue",
+        "features": [
+            "Slim Fit",
+            "Lightweight",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jeans?lock=70",
+        "views": 900,
+        "purchases": 111
+    },
+    {
+        "id": 163,
+        "title": "Habitat Rustic Bed Frame - Oak",
+        "description": "Experience the best with the Habitat Rustic Bed Frame. Designed for everyday use with sturdy metal frame, memory foam, and adjustable height. Available in a stunning Oak finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 996.34,
+        "brand": "Habitat",
+        "color": "Oak",
+        "features": [
+            "Sturdy Metal Frame",
+            "Memory Foam",
+            "Adjustable Height"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,bedframe?lock=677",
+        "views": 94,
+        "purchases": 125
+    },
+    {
+        "id": 164,
+        "title": "Thread & Co Urban Sweater - Mustard Yellow",
+        "description": "Experience the best with the Thread & Co Urban Sweater. Designed for everyday use with 100% cotton, eco-friendly, and lightweight. Available in a stunning Mustard Yellow finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 15.22,
+        "brand": "Thread & Co",
+        "color": "Mustard Yellow",
+        "features": [
+            "100% Cotton",
+            "Eco-friendly",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sweater?lock=666",
+        "views": 639,
+        "purchases": 147
+    },
+    {
+        "id": 165,
+        "title": "Synapse Nexus Laptop - Ocean Blue",
+        "description": "Experience the best with the Synapse Nexus Laptop. Designed for everyday use with bluetooth 5.3, 120hz display, and ray tracing. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 881.17,
+        "brand": "Synapse",
+        "color": "Ocean Blue",
+        "features": [
+            "Bluetooth 5.3",
+            "120Hz Display",
+            "Ray Tracing"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,laptop?lock=381",
+        "views": 294,
+        "purchases": 190
+    },
+    {
+        "id": 166,
+        "title": "Aura Nexus VR Headset - Alpine White",
+        "description": "Experience the best with the Aura Nexus VR Headset. Designed for everyday use with ray tracing, touchscreen, and 120hz display. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1012.08,
+        "brand": "Aura",
+        "color": "Alpine White",
+        "features": [
+            "Ray Tracing",
+            "Touchscreen",
+            "120Hz Display"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=492",
+        "views": 239,
+        "purchases": 72
+    },
+    {
+        "id": 167,
+        "title": "Hearth Ergonomic TV Stand - Slate Gray",
+        "description": "Experience the best with the Hearth Ergonomic TV Stand. Designed for everyday use with genuine leather, adjustable height, and solid wood. Available in a stunning Slate Gray finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 964.28,
+        "brand": "Hearth",
+        "color": "Slate Gray",
+        "features": [
+            "Genuine Leather",
+            "Adjustable Height",
+            "Solid Wood"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,tvstand?lock=112",
+        "views": 298,
+        "purchases": 158
+    },
+    {
+        "id": 168,
+        "title": "Forma Lux Nightstand - Oak",
+        "description": "Experience the best with the Forma Lux Nightstand. Designed for everyday use with adjustable height, easy assembly, and solid wood. Available in a stunning Oak finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 949.04,
+        "brand": "Forma",
+        "color": "Oak",
+        "features": [
+            "Adjustable Height",
+            "Easy Assembly",
+            "Solid Wood"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,nightstand?lock=156",
+        "views": 18,
+        "purchases": 41
+    },
+    {
+        "id": 169,
+        "title": "Velvet Essential Chinos - Olive Green",
+        "description": "Experience the best with the Velvet Essential Chinos. Designed for everyday use with waterproof, slim fit, and breathable. Available in a stunning Olive Green finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 113.94,
+        "brand": "Velvet",
+        "color": "Olive Green",
+        "features": [
+            "Waterproof",
+            "Slim Fit",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,chinos?lock=799",
+        "views": 833,
+        "purchases": 1
+    },
+    {
+        "id": 170,
+        "title": "Aura Smart Laptop - Ocean Blue",
+        "description": "Experience the best with the Aura Smart Laptop. Designed for everyday use with water resistant, bluetooth 5.3, and long battery life. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1365.44,
+        "brand": "Aura",
+        "color": "Ocean Blue",
+        "features": [
+            "Water Resistant",
+            "Bluetooth 5.3",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,laptop?lock=902",
+        "views": 573,
+        "purchases": 180
+    },
+    {
+        "id": 171,
+        "title": "Pulse Nexus VR Headset - Alpine White",
+        "description": "Experience the best with the Pulse Nexus VR Headset. Designed for everyday use with long battery life, ray tracing, and bluetooth 5.3. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1471.0,
+        "brand": "Pulse",
+        "color": "Alpine White",
+        "features": [
+            "Long Battery Life",
+            "Ray Tracing",
+            "Bluetooth 5.3"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=432",
+        "views": 906,
+        "purchases": 125
+    },
+    {
+        "id": 172,
+        "title": "Thread & Co Vintage Chinos - Charcoal",
+        "description": "Experience the best with the Thread & Co Vintage Chinos. Designed for everyday use with stretchable, breathable, and slim fit. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 181.97,
+        "brand": "Thread & Co",
+        "color": "Charcoal",
+        "features": [
+            "Stretchable",
+            "Breathable",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,chinos?lock=473",
+        "views": 657,
+        "purchases": 125
+    },
+    {
+        "id": 173,
+        "title": "Synapse Hyper Wireless Earbuds - Midnight Black",
+        "description": "Experience the best with the Synapse Hyper Wireless Earbuds. Designed for everyday use with bluetooth 5.3, water resistant, and touchscreen. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 261.48,
+        "brand": "Synapse",
+        "color": "Midnight Black",
+        "features": [
+            "Bluetooth 5.3",
+            "Water Resistant",
+            "Touchscreen"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,wirelessearbuds?lock=837",
+        "views": 24,
+        "purchases": 88
+    },
+    {
+        "id": 174,
+        "title": "Synapse Quantum Smartwatch - Ocean Blue",
+        "description": "Experience the best with the Synapse Quantum Smartwatch. Designed for everyday use with bluetooth 5.3, noise cancelling, and 5g ready. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 271.16,
+        "brand": "Synapse",
+        "color": "Ocean Blue",
+        "features": [
+            "Bluetooth 5.3",
+            "Noise Cancelling",
+            "5G Ready"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartwatch?lock=887",
+        "views": 524,
+        "purchases": 198
+    },
+    {
+        "id": 175,
+        "title": "Synapse Nexus Smartphone - Midnight Black",
+        "description": "Experience the best with the Synapse Nexus Smartphone. Designed for everyday use with long battery life, ray tracing, and noise cancelling. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1454.63,
+        "brand": "Synapse",
+        "color": "Midnight Black",
+        "features": [
+            "Long Battery Life",
+            "Ray Tracing",
+            "Noise Cancelling"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartphone?lock=427",
+        "views": 131,
+        "purchases": 58
+    },
+    {
+        "id": 176,
+        "title": "Thread & Co Vintage Hoodie - Mustard Yellow",
+        "description": "Experience the best with the Thread & Co Vintage Hoodie. Designed for everyday use with slim fit, eco-friendly, and breathable. Available in a stunning Mustard Yellow finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 105.16,
+        "brand": "Thread & Co",
+        "color": "Mustard Yellow",
+        "features": [
+            "Slim Fit",
+            "Eco-friendly",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,hoodie?lock=16",
+        "views": 278,
+        "purchases": 179
+    },
+    {
+        "id": 177,
+        "title": "Elevate Urban Jacket - Pastel Pink",
+        "description": "Experience the best with the Elevate Urban Jacket. Designed for everyday use with 100% cotton, waterproof, and lightweight. Available in a stunning Pastel Pink finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 60.4,
+        "brand": "Elevate",
+        "color": "Pastel Pink",
+        "features": [
+            "100% Cotton",
+            "Waterproof",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,jacket?lock=563",
+        "views": 260,
+        "purchases": 122
+    },
+    {
+        "id": 178,
+        "title": "Nomad Classic Dress - Olive Green",
+        "description": "Experience the best with the Nomad Classic Dress. Designed for everyday use with slim fit, 100% cotton, and lightweight. Available in a stunning Olive Green finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 35.33,
+        "brand": "Nomad",
+        "color": "Olive Green",
+        "features": [
+            "Slim Fit",
+            "100% Cotton",
+            "Lightweight"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,dress?lock=489",
+        "views": 759,
+        "purchases": 15
+    },
+    {
+        "id": 179,
+        "title": "Haven Contemporary Nightstand - Oak",
+        "description": "Experience the best with the Haven Contemporary Nightstand. Designed for everyday use with adjustable height, memory foam, and easy assembly. Available in a stunning Oak finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1091.05,
+        "brand": "Haven",
+        "color": "Oak",
+        "features": [
+            "Adjustable Height",
+            "Memory Foam",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,nightstand?lock=780",
+        "views": 376,
+        "purchases": 192
+    },
+    {
+        "id": 180,
+        "title": "Forma Mid-Century Lounge Chair - Cream",
+        "description": "Experience the best with the Forma Mid-Century Lounge Chair. Designed for everyday use with adjustable height, memory foam, and sturdy metal frame. Available in a stunning Cream finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1519.71,
+        "brand": "Forma",
+        "color": "Cream",
+        "features": [
+            "Adjustable Height",
+            "Memory Foam",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,loungechair?lock=812",
+        "views": 334,
+        "purchases": 179
+    },
+    {
+        "id": 181,
+        "title": "Nomad Vintage T-Shirt - Crimson Red",
+        "description": "Experience the best with the Nomad Vintage T-Shirt. Designed for everyday use with 100% cotton, lightweight, and waterproof. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 77.23,
+        "brand": "Nomad",
+        "color": "Crimson Red",
+        "features": [
+            "100% Cotton",
+            "Lightweight",
+            "Waterproof"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,t-shirt?lock=9",
+        "views": 538,
+        "purchases": 43
+    },
+    {
+        "id": 182,
+        "title": "Urbanite Modern Sneakers - Crimson Red",
+        "description": "Experience the best with the Urbanite Modern Sneakers. Designed for everyday use with stretchable, 100% cotton, and slim fit. Available in a stunning Crimson Red finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 38.68,
+        "brand": "Urbanite",
+        "color": "Crimson Red",
+        "features": [
+            "Stretchable",
+            "100% Cotton",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sneakers?lock=696",
+        "views": 130,
+        "purchases": 52
+    },
+    {
+        "id": 183,
+        "title": "Synapse Quantum Wireless Earbuds - Midnight Black",
+        "description": "Experience the best with the Synapse Quantum Wireless Earbuds. Designed for everyday use with 5g ready, long battery life, and noise cancelling. Available in a stunning Midnight Black finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1192.31,
+        "brand": "Synapse",
+        "color": "Midnight Black",
+        "features": [
+            "5G Ready",
+            "Long Battery Life",
+            "Noise Cancelling"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,wirelessearbuds?lock=886",
+        "views": 710,
+        "purchases": 192
+    },
+    {
+        "id": 184,
+        "title": "Nomad Vintage Hoodie - Olive Green",
+        "description": "Experience the best with the Nomad Vintage Hoodie. Designed for everyday use with 100% cotton, eco-friendly, and breathable. Available in a stunning Olive Green finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 196.74,
+        "brand": "Nomad",
+        "color": "Olive Green",
+        "features": [
+            "100% Cotton",
+            "Eco-friendly",
+            "Breathable"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,hoodie?lock=33",
+        "views": 555,
+        "purchases": 88
+    },
+    {
+        "id": 185,
+        "title": "Synapse Pro Laptop - Space Gray",
+        "description": "Experience the best with the Synapse Pro Laptop. Designed for everyday use with noise cancelling, touchscreen, and bluetooth 5.3. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 871.41,
+        "brand": "Synapse",
+        "color": "Space Gray",
+        "features": [
+            "Noise Cancelling",
+            "Touchscreen",
+            "Bluetooth 5.3"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,laptop?lock=647",
+        "views": 617,
+        "purchases": 9
+    },
+    {
+        "id": 186,
+        "title": "Velvet Vintage Sweater - Charcoal",
+        "description": "Experience the best with the Velvet Vintage Sweater. Designed for everyday use with waterproof, stretchable, and slim fit. Available in a stunning Charcoal finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 163.56,
+        "brand": "Velvet",
+        "color": "Charcoal",
+        "features": [
+            "Waterproof",
+            "Stretchable",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sweater?lock=145",
+        "views": 136,
+        "purchases": 133
+    },
+    {
+        "id": 187,
+        "title": "Woodworks Lux Sofa - Matte Black",
+        "description": "Experience the best with the Woodworks Lux Sofa. Designed for everyday use with memory foam, sturdy metal frame, and easy assembly. Available in a stunning Matte Black finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 372.91,
+        "brand": "Woodworks",
+        "color": "Matte Black",
+        "features": [
+            "Memory Foam",
+            "Sturdy Metal Frame",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,sofa?lock=773",
+        "views": 22,
+        "purchases": 136
+    },
+    {
+        "id": 188,
+        "title": "Zenith Nexus 4K Monitor - Space Gray",
+        "description": "Experience the best with the Zenith Nexus 4K Monitor. Designed for everyday use with water resistant, ray tracing, and bluetooth 5.3. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 66.58,
+        "brand": "Zenith",
+        "color": "Space Gray",
+        "features": [
+            "Water Resistant",
+            "Ray Tracing",
+            "Bluetooth 5.3"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,4kmonitor?lock=588",
+        "views": 584,
+        "purchases": 36
+    },
+    {
+        "id": 189,
+        "title": "Pulse Quantum Smartphone - Alpine White",
+        "description": "Experience the best with the Pulse Quantum Smartphone. Designed for everyday use with water resistant, 5g ready, and long battery life. Available in a stunning Alpine White finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1312.55,
+        "brand": "Pulse",
+        "color": "Alpine White",
+        "features": [
+            "Water Resistant",
+            "5G Ready",
+            "Long Battery Life"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,smartphone?lock=218",
+        "views": 990,
+        "purchases": 114
+    },
+    {
+        "id": 190,
+        "title": "Pulse Aero Drone - Ocean Blue",
+        "description": "Experience the best with the Pulse Aero Drone. Designed for everyday use with 5g ready, long battery life, and ray tracing. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1024.96,
+        "brand": "Pulse",
+        "color": "Ocean Blue",
+        "features": [
+            "5G Ready",
+            "Long Battery Life",
+            "Ray Tracing"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,drone?lock=305",
+        "views": 832,
+        "purchases": 15
+    },
+    {
+        "id": 191,
+        "title": "Synapse Pro Mechanical Keyboard - Ocean Blue",
+        "description": "Experience the best with the Synapse Pro Mechanical Keyboard. Designed for everyday use with touchscreen, 120hz display, and ray tracing. Available in a stunning Ocean Blue finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 457.37,
+        "brand": "Synapse",
+        "color": "Ocean Blue",
+        "features": [
+            "Touchscreen",
+            "120Hz Display",
+            "Ray Tracing"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,mechanicalkeyboard?lock=230",
+        "views": 391,
+        "purchases": 98
+    },
+    {
+        "id": 192,
+        "title": "Pulse Smart VR Headset - Silver",
+        "description": "Experience the best with the Pulse Smart VR Headset. Designed for everyday use with 5g ready, noise cancelling, and ray tracing. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 773.71,
+        "brand": "Pulse",
+        "color": "Silver",
+        "features": [
+            "5G Ready",
+            "Noise Cancelling",
+            "Ray Tracing"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,vrheadset?lock=690",
+        "views": 393,
+        "purchases": 109
+    },
+    {
+        "id": 193,
+        "title": "Velvet Modern Polos - Beige",
+        "description": "Experience the best with the Velvet Modern Polos. Designed for everyday use with eco-friendly, slim fit, and 100% cotton. Available in a stunning Beige finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 140.14,
+        "brand": "Velvet",
+        "color": "Beige",
+        "features": [
+            "Eco-friendly",
+            "Slim Fit",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,polos?lock=193",
+        "views": 30,
+        "purchases": 185
+    },
+    {
+        "id": 194,
+        "title": "Hearth Ergonomic Coffee Table - Cream",
+        "description": "Experience the best with the Hearth Ergonomic Coffee Table. Designed for everyday use with tempered glass, adjustable height, and sturdy metal frame. Available in a stunning Cream finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1460.37,
+        "brand": "Hearth",
+        "color": "Cream",
+        "features": [
+            "Tempered Glass",
+            "Adjustable Height",
+            "Sturdy Metal Frame"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,coffeetable?lock=85",
+        "views": 214,
+        "purchases": 73
+    },
+    {
+        "id": 195,
+        "title": "Velvet Vintage Sweater - Mustard Yellow",
+        "description": "Experience the best with the Velvet Vintage Sweater. Designed for everyday use with stretchable, slim fit, and 100% cotton. Available in a stunning Mustard Yellow finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 92.88,
+        "brand": "Velvet",
+        "color": "Mustard Yellow",
+        "features": [
+            "Stretchable",
+            "Slim Fit",
+            "100% Cotton"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,sweater?lock=285",
+        "views": 137,
+        "purchases": 39
+    },
+    {
+        "id": 196,
+        "title": "Woodworks Rustic Sofa - Walnut",
+        "description": "Experience the best with the Woodworks Rustic Sofa. Designed for everyday use with solid wood, tempered glass, and easy assembly. Available in a stunning Walnut finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 519.07,
+        "brand": "Woodworks",
+        "color": "Walnut",
+        "features": [
+            "Solid Wood",
+            "Tempered Glass",
+            "Easy Assembly"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,sofa?lock=819",
+        "views": 821,
+        "purchases": 198
+    },
+    {
+        "id": 197,
+        "title": "Aura Nexus 4K Monitor - Silver",
+        "description": "Experience the best with the Aura Nexus 4K Monitor. Designed for everyday use with noise cancelling, ray tracing, and bluetooth 5.3. Available in a stunning Silver finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 1138.81,
+        "brand": "Aura",
+        "color": "Silver",
+        "features": [
+            "Noise Cancelling",
+            "Ray Tracing",
+            "Bluetooth 5.3"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,4kmonitor?lock=947",
+        "views": 853,
+        "purchases": 67
+    },
+    {
+        "id": 198,
+        "title": "Habitat Minimalist Dining Table - Mahogany",
+        "description": "Experience the best with the Habitat Minimalist Dining Table. Designed for everyday use with genuine leather, solid wood, and memory foam. Available in a stunning Mahogany finish. Perfect for those who value quality and style in the furniture domain.",
+        "category": "Furniture",
+        "price": 1571.3,
+        "brand": "Habitat",
+        "color": "Mahogany",
+        "features": [
+            "Genuine Leather",
+            "Solid Wood",
+            "Memory Foam"
+        ],
+        "image_url": "https://loremflickr.com/400/400/furniture,diningtable?lock=754",
+        "views": 875,
+        "purchases": 48
+    },
+    {
+        "id": 199,
+        "title": "Velvet Essential Chinos - Navy Blue",
+        "description": "Experience the best with the Velvet Essential Chinos. Designed for everyday use with waterproof, 100% cotton, and slim fit. Available in a stunning Navy Blue finish. Perfect for those who value quality and style in the clothing domain.",
+        "category": "Clothing",
+        "price": 107.38,
+        "brand": "Velvet",
+        "color": "Navy Blue",
+        "features": [
+            "Waterproof",
+            "100% Cotton",
+            "Slim Fit"
+        ],
+        "image_url": "https://loremflickr.com/400/400/clothing,chinos?lock=653",
+        "views": 100,
+        "purchases": 81
+    },
+    {
+        "id": 200,
+        "title": "Synapse Ultra Gaming Mouse - Space Gray",
+        "description": "Experience the best with the Synapse Ultra Gaming Mouse. Designed for everyday use with 5g ready, 120hz display, and bluetooth 5.3. Available in a stunning Space Gray finish. Perfect for those who value quality and style in the electronics domain.",
+        "category": "Electronics",
+        "price": 623.93,
+        "brand": "Synapse",
+        "color": "Space Gray",
+        "features": [
+            "5G Ready",
+            "120Hz Display",
+            "Bluetooth 5.3"
+        ],
+        "image_url": "https://loremflickr.com/400/400/electronics,gamingmouse?lock=457",
+        "views": 890,
+        "purchases": 192
+    }
+]
